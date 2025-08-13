@@ -1,0 +1,288 @@
+/* Import Google font - Poppins */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Centered Text Styling */
+.centered-text {
+  text-align: center;
+  /* Centers text horizontally */
+  font-size: 44px;
+  /* Default font size */
+  font-weight: bold;
+  margin-top: 300px;
+  color: #fff;
+  font-family: 'cursive';
+  animation: fadeInUp 2s ease-in-out;
+  padding: 20px;
+  word-wrap: break-word;
+  /* Prevents long text from overflowing */
+  line-height: 1.5;
+  /* Improves readability */
+}
+
+/* Responsive Styling */
+@media (max-width: 768px) {
+  .centered-text {
+    font-size: 42px;
+    /* Adjust font size for smaller screens */
+    padding: 15px;
+    /* Adjust padding for smaller screens */
+  }
+}
+
+@media (max-width: 480px) {
+  .centered-text {
+    font-size: 42px;
+    /* Further reduce font size for very small screens */
+    padding: 10px;
+  }
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Ensure the body and html are reset to avoid unwanted spacing */
+/* Make sure the body and html fill the full screen */
+html,
+body {
+  height: 100%;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  /* Center vertically */
+  justify-content: center;
+  /* Center horizontally */
+  font-family: Arial, sans-serif;
+}
+
+/* General Header Styling */
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px 20px;
+  background-color: transparent;
+  /* Optional: Can change to a color like rgba(0, 0, 0, 0.7) */
+  z-index: 1000;
+  transition: background-color 0.3s ease;
+  /* Smooth transition if you want to change the bg color */
+}
+
+/* Responsive Styling for Mobile */
+@media (max-width: 768px) {
+  .header {
+    padding: 8px 15px;
+    /* Reduce padding for mobile devices */
+    background-color: rgba(0, 0, 0, 0.7);
+    /* Semi-transparent background for better visibility */
+  }
+}
+
+/* Further adjustments for very small screens */
+@media (max-width: 480px) {
+  .header {
+    padding: 5px 10px;
+    /* Even smaller padding for very small screens */
+  }
+}
+
+
+/* Navigation container */
+.nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Logo inside nav */
+.nav_logo {
+  display: inline-block;
+}
+
+/* Logo styling */
+.logo {
+  width: 120px;
+  /* Adjust width as needed */
+  height: auto;
+  /* Keep aspect ratio */
+}
+
+
+/* Button styling */
+.button {
+  margin-top: -30px;
+  background-color: transparent;
+  /* Transparent background */
+  color: white;
+  /* White text */
+  font-weight: bold;
+  /* Bold text */
+  padding: 10px 20px;
+  /* Add some padding for better size */
+  border: 2px solid white;
+  /* White border */
+  border-radius: 10px;
+  /* Optional: Rounded corners */
+  cursor: pointer;
+  /* Show pointer cursor on hover */
+  font-size: 16px;
+  /* Adjust font size */
+  text-transform: uppercase;
+  /* Uppercase text */
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+  /* Smooth background & border color change on hover */
+}
+
+.button:hover {
+  background-color: #8e44ad;
+  /* Orange background on hover */
+  border-color: #8e44ad;
+  /* Orange border on hover */
+}
+
+
+
+.button:active {
+  transform: scale(0.98);
+}
+
+/* Home Section */
+/* Full-screen div with background image */
+/* Full-screen video background */
+.home {
+  position: fixed;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; /* Align content to the left */
+  padding-left: 10%; /* Adjust left padding */
+}
+
+/* Video Styling */
+.bg-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: brightness(65%);
+}
+
+/* Centered content */
+.centered-text {
+  position: relative;
+  z-index: 1;
+  color: rgba(255, 255, 255, 0.79);
+  font-family: Arial, sans-serif;
+  text-align: left; /* Align text to the left */
+  margin-top: 0px;
+  max-width: 1000px; /* Keep content width reasonable */
+  animation: fadeIn 1.5s ease-in-out;
+}
+
+/* Main heading */
+.centered-text h1 {
+  font-size: 3rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+  letter-spacing: 2px; /* Adds a sophisticated touch */
+  animation: slideUp 1s ease-in-out forwards;
+}
+
+/* Subtext */
+.centered-text p {
+  font-size: 1.3rem; /* Slightly increased for better readability */
+  font-weight: 500; /* Medium weight for a refined look */
+  color: whitesmoke; /* Classy dark gray color */
+  text-align: left; /* Centering the text */
+  margin-bottom: 20px;
+  box-shadow: 2px 4px 10px rgba(0, 0, 0, 0.1); /* Subtle shadow effect */
+  animation: slideUp 1s ease-in-out forwards;
+}
+
+//* Button Container */
+.button-group {
+  display: flex;
+  flex-direction: column; /* Stack buttons vertically */
+  gap: 15px;
+  opacity: 0;
+  animation: fadeIn 1.5s ease-in-out forwards;
+  animation-delay: 0.5s;
+}
+
+/* Button Styles */
+.btn {
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: 2px solid #3498db;
+  cursor: pointer;
+  border-radius: 25px;
+  background: transparent;
+  color: white;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover Effects */
+.btn:hover {
+  background: rgb(255, 255, 255);
+  color: black;
+  transform: translateX(5px);
+}
+
+.button{
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  border: 2px solid #3498db;
+  cursor: pointer;
+  border-radius: 25px;
+  background: transparent;
+  color: white;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover Effects */
+.button:hover {
+  background: white;
+  color: black;
+  transform: translateX(5px);
+}
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Form Container */

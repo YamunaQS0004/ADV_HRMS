@@ -1,0 +1,174 @@
+.single-report {
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+  padding: 20px;
+}
+
+.single-report:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.s-report-inner {
+  background: #f8f9fa;
+  border-radius: 8px;
+  padding: 20px;
+  text-align: center;
+}
+
+.icon {
+  font-size: 30px;
+  color: #007bff;
+  margin-bottom: 10px;
+}
+
+.s-report-title h4 {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.d-flex h1 {
+  font-size: 24px;
+  font-weight: bold;
+  color: #007bff;
+}
+
+.d-flex span {
+  font-size: 14px;
+  font-weight: 500;
+  color: #6c757d;
+}
+
+.custom-card {
+  /* height: 100%; */
+  max-height: 200px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px;
+  background: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+  padding: 20px;
+  text-align: center;
+  border-top: 4px solid #8856e1;
+  /* border-top: 4px solid #a27a18; */
+  /* border-top: 4px solid #e91e63; */
+}
+
+
+.custom-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 10px rgba(0, 0, 0, 0.15);
+}
+
+.custom-card .card-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+  text-align: left;
+  margin-bottom: 10px;
+}
+
+
+
+.custom-card .user-info {
+  text-align: left;
+  margin-left: 15px;
+}
+
+.custom-card .user-info h5 {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 5px;
+}
+
+.custom-card .user-info p {
+  font-size: 14px;
+  color: #666;
+  margin: 0;
+}
+
+.custom-card .empty-msg {
+  font-size: 14px;
+  font-weight: 500;
+  color: #777;
+  margin-top: 10px;
+}
+
+.custom-card .illustration {
+  max-width: 80%;
+  height: auto;
+  margin-top: 10px;
+}
+
+#leaveChart {
+  max-width: 200px;
+  max-height: 200px;
+  display: block;
+  margin-left: 0;
+  /* Align left */
+}
+
+.custom-bg {
+  background: #c88c31 !important;
+  overflow: hidden;
+  position: relative;
+}
+
+.custom-bg1 {
+  background: #00e0ee !important;
+  overflow: hidden;
+  position: relative;
+}
+
+.custom-bg2 {
+  background: #d8a88e !important;
+  overflow: hidden;
+  position: relative;
+}
+
+.single-report span {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1b1919 !important;
+  letter-spacing: 0;
+}
+/* Style carousel controls */
+#onLeaveCarousel .carousel-control-prev,
+#onLeaveCarousel .carousel-control-next,
+ .carousel-control-prev,
+ .carousel-control-next {
+  width: 30px;
+  height: 30px;
+  background-color: rgba(0, 0, 0, 0.3);
+  border-radius: 50%;
+  top: 45%;
+  transform: translateY(-50%);
+}
+
+/* Positioning the buttons closer to the card edges */
+ .carousel-control-prev,
+#onLeaveCarousel .carousel-control-prev {
+  left: -10px;
+}
+
+ .carousel-control-next,
+#onLeaveCarousel .carousel-control-next {
+  right: -10px;
+}
+
+/* Reduce the size of the arrow icons */
+ .carousel-control-prev-icon,
+ .carousel-control-next-icon,
+#onLeaveCarousel .carousel-control-prev-icon,
+#onLeaveCarousel .carousel-control-next-icon {
+  width: 10px;
+  height: 10px;
+}

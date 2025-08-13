@@ -1,0 +1,9 @@
+<div class="user-profile pull-right">
+         <img class="avatar user-thumb" src="../assets/images/tl.png" alt="avatar">
+        <h4 class="user-name dropdown-toggle" data-toggle="dropdown"><?php include 'tl_login.php' ?> <i class="fa fa-angle-down"></i></h4>
+         <div class="dropdown-menu">
+            <a class="dropdown-item" href="view-profile.php">View Profile</a>
+            <a class="dropdown-item" href="change-tl-password.php">Password</a>
+            <a class="dropdown-item" href="logout.php">Log Out</a>
+     </div>
+</div>
